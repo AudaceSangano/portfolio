@@ -76,6 +76,8 @@ dd{max-width:28em}
 
 footer h2{max-width:15em;margin-bottom:24px}
 .mail{display:inline-block;font-size:clamp(21px,3.4vw,40px);color:var(--bead);overflow-wrap:anywhere}
+.tel{margin-top:14px;font-size:clamp(19px,2.2vw,26px)}
+.tel a{display:inline-block;padding-block:6px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;margin-top:clamp(44px,6vw,80px)}
 .foot a{display:inline-block;padding:10px 0;margin-right:20px}
 .foot p{align-self:center}
